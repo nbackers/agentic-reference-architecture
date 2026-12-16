@@ -1,0 +1,57 @@
+name: Pattern proposal
+description: Propose a new pattern, or a change to an existing one
+labels: [pattern]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Patterns from real delivery are welcome, including ones that failed. Describe the shape, not
+        the customer. **No customer names, data or anything that identifies a real organisation.**
+  - type: input
+    id: name
+    attributes:
+      label: Pattern name
+      description: Short and descriptive, for example "Agents propose, code decides".
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What goes wrong without this pattern?
+    validations:
+      required: true
+  - type: textarea
+    id: forces
+    attributes:
+      label: Forces
+      description: What pulls in different directions?
+  - type: textarea
+    id: solution
+    attributes:
+      label: Solution
+      description: The shape of the answer. A mermaid diagram is welcome.
+    validations:
+      required: true
+  - type: textarea
+    id: options
+    attributes:
+      label: Microsoft implementation options
+      description: Which products or capabilities implement it? Say if any are in preview.
+  - type: textarea
+    id: tradeoffs
+    attributes:
+      label: Trade-offs
+      description: What does it cost? When should it not be used?
+    validations:
+      required: true
+  - type: dropdown
+    id: evidence
+    attributes:
+      label: How do you know it works?
+      options:
+        - "Used in delivery"
+        - "Built in a reference or sample"
+        - "Design idea, not yet tried"
+    validations:
+      required: true

@@ -1,0 +1,11 @@
+{
+  "name": "agentic-reference-architecture",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node scripts/check-docs.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

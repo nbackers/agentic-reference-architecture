@@ -1,0 +1,51 @@
+name: Correction
+description: A product name, capability or limit has changed
+labels: [correction]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Product details change quickly and this repo cannot check them live. Dated corrections with a
+        public source are the most useful contribution.
+        **No customer names, internal information, tenant ids or personal information.**
+  - type: input
+    id: location
+    attributes:
+      label: Where in the repo?
+      description: File and section, for example docs/decision-framework.md, "The four options".
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What changed?
+      options:
+        - "Product or feature renamed"
+        - "Preview became generally available"
+        - "Capability added or removed"
+        - "Limit, tier or availability changed"
+        - "Feature retired or deprecated"
+        - "The repo was wrong when written"
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: What the repo says, and what is now correct
+    validations:
+      required: true
+  - type: input
+    id: date-checked
+    attributes:
+      label: Date checked
+      description: When you confirmed the current state, as YYYY-MM-DD.
+      placeholder: "2026-12-16"
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source link
+      description: A public source, such as product documentation or a release announcement.
+    validations:
+      required: true
